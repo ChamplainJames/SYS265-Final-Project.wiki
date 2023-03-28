@@ -1,3 +1,4 @@
+# Virtual Machines
 |Systems | IPS | Description | 
 | --- | --- | --- |
 | FW01 | 172.16.1 |  |
@@ -14,7 +15,9 @@
 | WKS01 | 172.16.1 |  |
 | WKS02 | 172.16.1 |  |
 
--------------------------------
+---
+
+# Requirements 
 
 |Requirement | Description | Test | 
 | --- | --- | --- |
@@ -32,3 +35,13 @@
 | 12 | Use Ansible to install a yum package. |  |
 | 13 | Use Ansible to add a new Linux local user can be an SSH user or one with a password. |  |
 | 14 | Use Ansible to add a new Windows domain user. |  |
+
+---
+
+# Milestones
+
+| Mileston | Description |  
+| --- | --- |
+| Mileston 1 | Milstone Deliverables | 
+| Mileston 2 | Milstone Deliverables | 
+| Mileston 3 | Milstone Deliverables | 
