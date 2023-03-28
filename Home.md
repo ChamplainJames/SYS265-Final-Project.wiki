@@ -1,19 +1,19 @@
 # Virtual Machines
 |Systems | IPS | Description | 
 | --- | --- | --- |
-| FW01 | 172.16.1 |  |
-| DOCKER | 172.16.1 |  |
-| DHCP1| 172.16.1 |  |
-| DHCP2 | 172.16.1 |  |
-| DC1 | 172.16.1 |  |
-| DC2 | 172.16.1 |  |
-| MGMT01 | 172.16.1 |  |
-| MGMT02 | 172.16.1 |  |
-| UTIL | 172.16.1 |  |
-| DFS1 | 172.16.1 |  |
-| DFS2 | 172.16.1 |  |
-| WKS01 | 172.16.1 |  |
-| WKS02 | 172.16.1 |  |
+| FW01 | 172.16.1 | Firewall Box |
+| DOCKER | 172.16.1 | Docker Application Box |
+| DHCP1| 172.16.1 | DHCP1 |
+| DHCP2 | 172.16.1 | DHCP2 (Redundancy) |
+| DC1 | 172.16.1 | DNS 1 |
+| DC2 | 172.16.1 | DNS 2 |
+| MGMT01 | 172.16.1 | Domain Management |
+| MGMT02 | 172.16.1 | Ansible Management |
+| UTIL | 172.16.1 | Util |
+| DFS1 | 172.16.1 | DFS 1 |
+| DFS2 | 172.16.1 | DFS 2 (Redundancy) |
+| WKS01 | 172.16.1 | Workstation |
+| WKS02 | 172.16.1 | Workstation |
 
 ---
 
