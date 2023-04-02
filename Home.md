@@ -56,7 +56,7 @@
 
 # Build Documentation
 
-* [[WKS01 & WKS02]]
+* [[WKS01 and WKS02]]
 * [[DC1 & DC2]]
 * [[MGMT01]]
 * [[MGMT02]]
