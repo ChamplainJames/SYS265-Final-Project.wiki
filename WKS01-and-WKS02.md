@@ -2,7 +2,7 @@
 
 ---
 
-**OS:** Windows 10
+**OS:** Windows 10 Enterprise
 
 **Addresses:**
      
