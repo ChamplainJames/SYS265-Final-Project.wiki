@@ -1,5 +1,5 @@
 # Network Diagram
-![diagram 2](https://user-images.githubusercontent.com/89947377/229374210-bef60324-3975-4f8d-bc9c-305d037fcba0.png)
+![diagram 3](https://user-images.githubusercontent.com/89947377/229374512-68ccf51b-3395-40db-8ba0-0226b88c63fb.png)
 
 ---
 
