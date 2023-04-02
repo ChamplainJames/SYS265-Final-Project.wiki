@@ -1,5 +1,5 @@
 # Network Diagram
-![milestone1 first](https://user-images.githubusercontent.com/89947377/229373223-49462613-19d4-4488-b5d4-1cfc3d693d97.png)
+![diagram 2](https://user-images.githubusercontent.com/89947377/229374210-bef60324-3975-4f8d-bc9c-305d037fcba0.png)
 
 ---
 
