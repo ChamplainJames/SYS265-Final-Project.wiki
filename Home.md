@@ -57,7 +57,7 @@
 # Build Documentation
 
 * [[FW-Final]]
-* [[WKS01 and WKS02]]
+* [[W1-Final and W2-Final]]
 * [[DC1 and DC2]]
 * [[MGMT01]]
 * [[MGMT02]]
