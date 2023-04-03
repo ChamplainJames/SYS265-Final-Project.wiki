@@ -10,9 +10,15 @@ Required Packages:
 sudo yum install realmd oddjob oddjob-m oddjob-mkhomedir ssd samba-common-tools
 
 
+
+
+
 To join final.local:
 
 sudo realm join final.local --user=sys-adm-dom
+
+
+
 
 
 Once joined use realm list to confirm Util successfully joined
