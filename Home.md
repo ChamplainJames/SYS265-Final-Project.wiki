@@ -47,9 +47,9 @@
 
 | Mileston | Description |  
 | --- | --- |
-| Mileston 1 | Milstone Deliverables | 
-| Mileston 2 | Milstone Deliverables | 
-| Mileston 3 | Milstone Deliverables | 
+| Mileston 1 | [Milestone deliverables ](https://drive.google.com/file/d/1VdU1EV7zv1Z8fOtJfoH7-7E9rgG2R_8s/view?usp=sharing) | 
+| Mileston 2 | Milestone Deliverables | 
+| Mileston 3 | Milestone Deliverables | 
 
 
 ---
