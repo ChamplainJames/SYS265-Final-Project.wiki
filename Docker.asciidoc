@@ -1,0 +1,40 @@
+The below steps detail a connection to the official Docker repository by adding a new package source, adding the Docker GPG key for a valid download, and a package installation.
+
+-------------
+1. sudo apt update
+2. sudo apt install apt-transport-https ca-certificates curl software-properties-common
+3. curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+4. sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"
+5. sudo apt install docker-ce
+
+----------------
+1. sudo apt update
+2. sudo apt install docker-compose
+3. sudo dnf install docker-compose
+4. sudo yum install docker-compose
+5. mkdir ~/pihole
+6. cd ~/pihole
+7. nano docker-compose.yml
+    '''
+version: "3"
+
+services:
+  pihole:
+    container_name: pihole
+    image: pihole/pihole:latest
+    ports:
+      - "53:53/tcp"
+      - "53:53/udp"
+      - "67:67/udp"
+      - "80:80/tcp"
+    environment:
+      TZ: 'America/Chicago'
+      # WEBPASSWORD: 'set a secure password here or it will be random'
+    volumes:
+      - './etc-pihole:/etc/pihole'
+      - './etc-dnsmasq.d:/etc/dnsmasq.d'
+    cap_add:
+      - NET_ADMIN
+    restart: unless-stopped
+'''
+
